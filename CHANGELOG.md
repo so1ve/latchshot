@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1](https://github.com/so1ve/latchshot/compare/v0.4.0...v0.4.1) - 2026-12-09
+
+### Other
+
+- *(deps)* update rust crate serde to v1.0.230 ([#43](https://github.com/so1ve/latchshot/pull/43))
+- *(deps)* lock file maintenance ([#44](https://github.com/so1ve/latchshot/pull/44))
+- *(deps)* lock file maintenance ([#42](https://github.com/so1ve/latchshot/pull/42))
+- *(deps)* update rust crate clap to v4.6.10 ([#40](https://github.com/so1ve/latchshot/pull/40))
+
 ## [0.4.0](https://github.com/so1ve/latchshot/compare/v0.3.0...v0.4.0) - 2026-11-23
 
 ### Added
